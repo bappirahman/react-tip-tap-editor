@@ -1,6 +1,6 @@
 "use client";
 
-// pnpm i @tailwindcss/typography
+// pnpm i -D @tailwindcss/typography
 // Add @plugin "@tailwindcss/typography"; in globals.css
 // pnpm i @tiptap/react @tiptap/pm @tiptap/starter-kit @tiptap/extension-highlight
 // pnpm dlx shadcn@latest add toggle button input popover select
@@ -57,7 +57,7 @@ export const TextEditor = ({
     editorProps: {
       attributes: {
         class:
-          "prose dark:prose-invert prose-sm sm:prose-base focus:outline-none max-w-none",
+          "prose dark:prose-invert prose-sm sm:prose-base focus:outline-none max-w-none min-h-[300px]",
       },
     },
     content,
@@ -76,7 +76,7 @@ export const TextEditor = ({
           <FloatingMenu editor={editor} />
         </>
       )}
-      <EditorContent editor={editor} className="min-h-[300px] px-4 py-3" />
+      <EditorContent editor={editor} className="px-4 py-3" />
     </div>
   );
 };
@@ -209,11 +209,11 @@ const ToolBar = ({ editor }: { editor: Editor }) => {
         </SelectTrigger>
         <SelectContent>
           <SelectItem value="paragraph">Paragraph</SelectItem>
-          <SelectItem value="heading2">Heading 1</SelectItem>
-          <SelectItem value="heading3">Heading 2</SelectItem>
-          <SelectItem value="heading4">Heading 3</SelectItem>
-          <SelectItem value="heading5">Heading 4</SelectItem>
-          <SelectItem value="heading6">Heading 5</SelectItem>
+          <SelectItem value="heading2">Heading 2</SelectItem>
+          <SelectItem value="heading3">Heading 3</SelectItem>
+          <SelectItem value="heading4">Heading 4</SelectItem>
+          <SelectItem value="heading5">Heading 5</SelectItem>
+          <SelectItem value="heading6">Heading 6</SelectItem>
         </SelectContent>
       </Select>
 
